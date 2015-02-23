@@ -20,7 +20,7 @@ Install the dependencies using the following command:
 
 First follow this guite to set-up Elphel ImageJ plugins
 
-[__ImageJ and Elphel plugins installation__](hhttps://github.com/F0x06/elphel-parallel-processing/wiki/ImageJ-and-Elphel-plugins-installation)
+[__ImageJ and Elphel plugins installation__](https://github.com/F0x06/elphel-parallel-processing/wiki/ImageJ-and-Elphel-plugins-installation)
 
 <br>Clone the repository using the following command:
 
