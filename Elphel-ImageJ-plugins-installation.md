@@ -16,21 +16,17 @@ Extract Fiji
 
     tar -vxf fiji-linux64.tar.gz
 
+Cd into Fiji plugins directory
+
+    cd Fiji.app/plugins
+
 Clone Elphel-ImageJ plugins
     
     git clone https://github.com/F0x06/imagej-elphel.git Elphel
 
-Cd into Elphel-ImageJ plugin directory
-    
-    cd Elphel
+Build Eyesis_Corrections plugin (don't carry about missing configuration XML error)
 
-Build plugin
-
-    mvn package
-
-Install built plugin
-
-    cp target/imagej-elphel-*.jar ../Fiji.app/plugins
+    ../ImageJ-linux64 --headless --compile-and-run Elphel/Eyesis_Correction.java
 
 ## Additional notes
 
