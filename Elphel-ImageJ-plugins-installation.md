@@ -4,7 +4,7 @@
 
 Install the dependencies using the following command:
 
-    $ sudo apt-get install maven
+    sudo apt-get install maven
 
 ## Installation
 
