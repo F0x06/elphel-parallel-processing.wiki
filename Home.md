@@ -1,0 +1,18 @@
+## Overview
+
+Elphel camera array images post processing using GNU parallel
+
+## Dependencies
+
+elphel-parallel-processing has been tested on Ubuntu 14.04 LTS and comes with the following package dependencies:
+
+* __enblend__
+* __parallel__
+* __imagemagick__
+* __realpath__
+
+## Installation
+
+Clone the repository using the command:
+
+    $ git clone --recursive https://github.com/F0x06/elphel-parallel-processing.git
