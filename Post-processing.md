@@ -53,13 +53,13 @@ The post processing is started using the __post_processing__ script
 ### Arguments details
 
 ```shell
-/data/footage/aiglon1/0/ # Source path containing JP4 images
-/data/footage/aiglon1/processed # Destination path to store processed images
--x /home/foxel/Bureau/CorrXMLS/00-0E-64-08-1C-D2/prefs.xml # Path to correction XML file
+/data/footage/capture/0/ # Source path containing JP4 images
+/data/footage/capture/processed # Destination path to store processed images
+-x /data/camera/00-0E-64-08-1C-D2/info/imagej-elphel/prefs.xml # Path to correction XML file
 ```
 
 ```shell
-post_processing /data/footage/aiglon1/0/ \
-/data/footage/aiglon1/processed \
--x /home/foxel/Bureau/CorrXMLS/00-0E-64-08-1C-D2/prefs.xml
+post_processing /data/footage/capture/0/ \
+/data/footage/capture/processed \
+-x /data/camera/00-0E-64-08-1C-D2/info/imagej-elphel/prefs.xml
 ```
