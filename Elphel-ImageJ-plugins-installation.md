@@ -31,3 +31,4 @@ Build Eyesis_Corrections plugin (don't carry about missing configuration XML err
 ## Additional notes
 
 Now you can move the __Fiji.app__ folder anywhere, the ImageJ binary executable are located in __Fiji.app/ImageJ-linux64__
+You may also need to add the ImageJ-linux64 binary into your __PATH__ environement variable 
