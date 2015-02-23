@@ -64,6 +64,8 @@ In order to run this script, you need to be in your home folder within your term
 -x /data/camera/00-0E-64-08-1C-D2/info/imagej-elphel/prefs.xml # Path to correction XML file
 ```
 
+### Command
+
 ```shell
 post_processing /data/footage/capture/0/ \
 /data/footage/capture/processed \
