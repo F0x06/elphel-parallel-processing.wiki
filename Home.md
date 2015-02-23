@@ -17,6 +17,6 @@ Install the dependencies using the following command:
 
     $ sudo apt-get install enblend parallel imagemagick realpath
 
-Clone the repository using the command:
+Clone the repository using the following command:
 
     $ git clone --recursive https://github.com/F0x06/elphel-parallel-processing.git
