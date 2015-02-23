@@ -4,7 +4,7 @@ The post processing is started using the __post_processing__ script
 
 ## Prerequests
 
-In order to run this script, you need to be in your home folder width your terminal, you can simply doing this with the following command
+In order to run this script, you need to be in your home folder within your terminal, you can simply doing this with the following command
 
     cd ~/
 
