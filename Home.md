@@ -13,6 +13,10 @@ elphel-parallel-processing has been tested on Ubuntu 14.04 LTS and comes with th
 
 ## Installation
 
+Install the dependencies using the command:
+
+    $ sudo apt-get install enblend parallel imagemagick realpath
+
 Clone the repository using the command:
 
     $ git clone --recursive https://github.com/F0x06/elphel-parallel-processing.git
