@@ -50,6 +50,8 @@ The post processing is started using the __post_processing__ script
 
 ## Usage example
 
-	post_processing /data/footage/aiglon1/0/ \ # Source path containing JP4 images 
-	/data/footage/aiglon1/processed \ # Destination path to store processed images
-	-x /home/foxel/Bureau/CorrXMLS/00-0E-64-08-1C-D2/prefs.xml # Path to correction XML file
+```shell
+post_processing /data/footage/aiglon1/0/ \ # Source path containing JP4 images
+/data/footage/aiglon1/processed \ # Destination path to store processed images
+-x /home/foxel/Bureau/CorrXMLS/00-0E-64-08-1C-D2/prefs.xml # Path to correction XML file
+```
