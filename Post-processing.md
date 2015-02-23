@@ -8,7 +8,7 @@ In order to run this script, you need to be in your home folder within your term
 
     cd ~/
 
-## Script usage
+## Script help
 
 	SYNOPSIS:
 
