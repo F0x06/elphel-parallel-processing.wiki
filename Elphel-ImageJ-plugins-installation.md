@@ -10,7 +10,7 @@ Install the dependencies using the following command:
 
 Download Fiji
 
-    wget http://jenkins.imagej.net/job/Stable-Fiji/lastSuccessfulBuild/artifact/fiji-linux64.tar.gz
+    wget wget http://fiji.sc/downloads/Life-Line/fiji-linux64-20140602.tar.gz
 
 Extract Fiji
 
