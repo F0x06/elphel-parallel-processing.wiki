@@ -47,3 +47,9 @@ The post processing is started using the __post_processing__ script
 	    -t,--truncate               eg if split == 8 and you dont want the 9th jp4
 		                        to be put in the next xml
 	    -M,--folder-max             maximum number of files per output directory
+
+## Usage example
+
+	post_processing /data/footage/aiglon1/0/ \ # Source path containing JP4 images 
+	/data/footage/aiglon1/processed \ # Destination path to store processed images
+	-x /home/foxel/Bureau/CorrXMLS/00-0E-64-08-1C-D2/prefs.xml # Path to correction XML file
