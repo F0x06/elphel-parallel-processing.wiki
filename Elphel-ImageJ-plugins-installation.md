@@ -14,7 +14,7 @@ Download Fiji
 
 Extract Fiji
 
-    tar -vxf fiji-linux64.tar.gz
+    tar -vxf fiji-linux64-20140602.tar.gz
 
 Cd into Fiji plugins directory
 
