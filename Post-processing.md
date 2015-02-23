@@ -1,6 +1,6 @@
 ## Overview
 
-The post processing is started using the __ post_processing__ script
+The post processing is started using the __post_processing__ script
 
 ## Script usage
 
