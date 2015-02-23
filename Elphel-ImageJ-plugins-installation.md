@@ -18,11 +18,11 @@ Extract Fiji
 
 Clone Elphel-ImageJ plugins
     
-    git clone https://github.com/FoxelSA/imagej-elphel
+    git clone https://github.com/F0x06/imagej-elphel.git Elphel
 
 Cd into Elphel-ImageJ plugin directory
     
-    cd imagej-elphel
+    cd Elphel
 
 Build plugin
 
