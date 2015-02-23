@@ -31,3 +31,7 @@ Build plugin
 Install built plugin
 
     cp target/imagej-elphel-*.jar ../Fiji.app/plugins
+
+## Additional notes
+
+Now you can move the __Fiji.app__ folder anywhere, the ImageJ binary executable are located in __Fiji.app/ImageJ-linux64__
