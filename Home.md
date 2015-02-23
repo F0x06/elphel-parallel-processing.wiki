@@ -21,7 +21,6 @@ Clone the repository using the following command:
 
     $ git clone --recursive https://github.com/F0x06/elphel-parallel-processing.git
 
-
 Cd to cloned repository
 
     cd elphel-parallel-processing
