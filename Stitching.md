@@ -58,6 +58,8 @@ In order to run this script, you need to be in your home folder within your term
 /data/footage/capture/stitched/ # Destination path to store stitched panoramas
 ```
 
+### Command
+
 ```shell
 stitching /data/footage/capture/processed/0/ \
 /data/footage/capture/stitched/
