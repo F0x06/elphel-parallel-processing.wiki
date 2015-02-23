@@ -2,6 +2,10 @@
 
 The stitching is started using the __stitching__ script
 
+## Prerequests
+
+In order to run this script, you need to be in your home folder within your terminal, you can simply doing this with the following command
+
 ## Script usage
 
 	SYNOPSIS:
