@@ -24,4 +24,4 @@ Clone the repository using the following command:
 ## Usage
 
 [Post Processing](https://github.com/F0x06/elphel-parallel-processing/wiki/Post-processing)
-[Stitching](https://github.com/F0x06/elphel-parallel-processing/wiki/Stitching)
+<br>[Stitching](https://github.com/F0x06/elphel-parallel-processing/wiki/Stitching)
