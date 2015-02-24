@@ -34,6 +34,10 @@ Install elphel-parallel-processing
 
     sudo make install
 
+Add ~/bin to your PATH environement variable
+
+    echo -e "export PATH=$(pwd)/bin:\$PATH\n$(cat ~/.bashrc)" > ~/.bashrc
+
 ## Usage
 
 [Post Processing](https://github.com/F0x06/elphel-parallel-processing/wiki/Post-processing)
