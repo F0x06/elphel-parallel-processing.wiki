@@ -20,6 +20,14 @@ Build Eyesis_Corrections plugin (don't carry about missing configuration XML err
 
     ../ImageJ-linux64 --headless --compile-and-run Elphel/Eyesis_Correction.java
 
+Cd into Fiji directory
+
+    cd ..
+
+Create a symlink of ImageJ-linux64 in /usr/local/bin
+
+    sudo ln -s $(pwd)/ImageJ-linux64 /usr/local/bin/ImageJ-linux64
+
 ## Additional notes
 
 Now you can move the __Fiji.app__ folder anywhere, the ImageJ binary executable are located in __Fiji.app/ImageJ-linux64__
