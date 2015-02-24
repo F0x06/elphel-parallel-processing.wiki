@@ -16,11 +16,11 @@ Install the dependencies using the following command:
 
     $ sudo apt-get install enblend parallel imagemagick realpath
 
-## Installation
-
-First follow this guite to set-up Elphel ImageJ plugins
+Install Elphel ImageJ plugins by following this guide
 
 [__ImageJ and Elphel plugins installation__](https://github.com/F0x06/elphel-parallel-processing/wiki/ImageJ-and-Elphel-plugins-installation)
+
+## Installation
 
 <br>Clone the repository using the following command:
 
