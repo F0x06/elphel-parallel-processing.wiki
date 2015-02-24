@@ -2,7 +2,7 @@
 
 Download Fiji
 
-    wget wget http://fiji.sc/downloads/Life-Line/fiji-linux64-20140602.tar.gz
+    wget http://fiji.sc/downloads/Life-Line/fiji-linux64-20140602.tar.gz
 
 Extract Fiji
 
