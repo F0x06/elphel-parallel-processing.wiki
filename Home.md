@@ -22,7 +22,7 @@ Install Elphel ImageJ plugins by following this guide
 
 ## Installation
 
-<br>Clone the repository using the following command:
+Clone the repository using the following command:
 
     $ git clone --recursive https://github.com/F0x06/elphel-parallel-processing.git
 
