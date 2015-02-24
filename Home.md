@@ -34,9 +34,17 @@ Install elphel-parallel-processing
 
     sudo make install
 
+Cd into your home directory
+
+    cd ~/
+
 Add ~/bin to your PATH environement variable
 
     echo -e "export PATH=$(pwd)/bin:\$PATH\n$(cat ~/.bashrc)" > ~/.bashrc
+
+Reload your .bashrc
+
+    . .bashrc
 
 ## Usage
 
