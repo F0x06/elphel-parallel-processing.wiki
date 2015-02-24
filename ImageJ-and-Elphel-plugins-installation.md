@@ -27,8 +27,3 @@ Cd into Fiji directory
 Create a symlink of ImageJ-linux64 in /usr/local/bin
 
     sudo ln -s $(pwd)/ImageJ-linux64 /usr/local/bin/ImageJ-linux64
-
-## Additional notes
-
-Now you can move the __Fiji.app__ folder anywhere, the ImageJ binary executable are located in __Fiji.app/ImageJ-linux64__
-<br>You may also need to add the ImageJ-linux64 binary into your __PATH__ environement variable 
