@@ -14,7 +14,7 @@ Cd into Fiji plugins directory
 
 Clone Elphel-ImageJ plugins
     
-    git clone https://github.com/F0x06/imagej-elphel.git Elphel && mv Elphel-git/src/main/java/ ./Elphel && rm -rf ./Elphel-git/
+    git clone https://github.com/F0x06/imagej-elphel.git Elphel-git && mv Elphel-git/src/main/java/ ./Elphel && rm -rf ./Elphel-git/
 
 Build Eyesis_Corrections plugin (don't carry about missing configuration XML error)
 
